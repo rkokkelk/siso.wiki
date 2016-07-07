@@ -1,4 +1,4 @@
-Welcome to the wiki for the SISO application. This wiki will describe everything related to this opensource project. It will includes elaborating of the supporting features and installation and configuration of the SISO application.
+The SISO application was designed to easily and securely share files with each other. This Wiki describes the necessary information regarding this project. 
 
 - [[Features|Features]]
 - [[Deployement|Deployement]]

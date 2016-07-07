@@ -42,5 +42,6 @@ There exists a docker build for the SISO application which makes using the appli
 
 ### Heroku
 
-It is also possible to deploy the SISO application to Heroku using the following button. 
+It is also possible to deploy the SISO application to Heroku. This can easily be done by click the following Heroku deploy button.
+
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?env[RAILS_ENV]=heroku)

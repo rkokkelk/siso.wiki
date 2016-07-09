@@ -20,7 +20,7 @@ IP_WHITE_LIST: 0.0.0.0/0,::1
 ``` 
 ### Language
 
-The SISO application has currently support for the Dutch and English language. The default language is set to English but can be changed to Dutch by setting the `LOCALE` option. Possible options are:
+The SISO application has support for the Dutch and English language. The default language is set to English but can be changed to Dutch by setting the `LOCALE` option. Possible options are:
 
 ```
 LOCALE: nl
@@ -29,7 +29,7 @@ LOCALE: en
 
 ## TLS Configuration
 
-The SISO application requires TLS support in order to function. So when the SISO application is used as a standalone application, it will generate an unsigned certificate if no other certificate is present. The certificate and keys is located at:
+The SISO application requires TLS support in order to function. So when the SISO application is used as a standalone application, it will generate an unsigned certificate if no other certificate is present. The certificate and keys are located at:
 
 - Key:  `tls/siso.key`
 - Cert: `tls/siso.pem`

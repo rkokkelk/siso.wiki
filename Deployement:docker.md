@@ -1,6 +1,6 @@
 # Docker
 
-There exists a docker build for the SISO application which makes using the application very easy. The docker build can be found [[here|https://hub.docker.com/r/rkokkelk/siso/]] Use the following steps to build and run the docker instance.
+There exists a docker build for the SISO application which makes using the application very easy. The docker build can be found at the [[docker hub|https://hub.docker.com/r/rkokkelk/siso/]]. Use the following steps to build and run the docker instance.
 
 1. Pull the docker build
   - `docker pull rkokkelk/siso`

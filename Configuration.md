@@ -1,10 +1,16 @@
 # Configuration
 
-The SISO application is mainly configured by altering the `config/config.yml` file. Only configure the part of the configuration file that is specified to be altered. 
+The SISO application is mainly configured by altering the configuration file or by adding environmental variables.
+
+**Note: options set in the configuration files take precedent then options set as environmental variables.**
+
+## config.yml
+
+The configuration file is located at `config/config.yml`.
 
 **Note: remember to restart the application after altering the configuration files in order for the changes to take effect.**
 
-## Whitelist
+### Whitelist
 
 The whitelist option specifies the ranges from which it is allowed to create new repositories. By default it is set to the entire IPv4 IP range. The option uses the [[CIDR|https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing]] notation for specifying the network ranges. Multiple ranges can be specified if they are comma separated.
  
@@ -12,7 +18,7 @@ The whitelist option specifies the ranges from which it is allowed to create new
 IP_WHITE_LIST: 192.168.0.0/24, 144.212.233.45/32, 2001:DB8::0/120
 IP_WHITE_LIST: 0.0.0.0/0,::1
 ``` 
-## Language
+### Language
 
 The SISO application has currently support for the Dutch and English language. The default language is set to English but can be changed to Dutch by setting the `LOCALE` option. Possible options are:
 

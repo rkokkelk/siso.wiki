@@ -16,9 +16,6 @@ IP_WHITE_LIST: 0.0.0.0/0,::1
 
 The SISO application has currently support for the Dutch and English language. The default language is set to English but can be changed to Dutch by setting the `LOCALE` option. Possible options are:
 
-- nl
-- en
-
 ```
 LOCALE: nl
 LOCALE: en

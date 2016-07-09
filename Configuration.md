@@ -35,3 +35,9 @@ The SISO application requires TLS support in order to function. So when the SISO
 - Cert: `tls/siso.pem`
 
 It is possible to implement another certificate by replacing these two files. The certificate itself is stored using the PEM format. 
+
+## Branding
+
+It is possible to add some sort of branding to the SISO application. This can be done by specifying a specific logo  which then will be shown at the top of the SISO application. The logo should be placed within the SISO application at `app/assets/images/logo.png`
+
+** Note: run `rake assets:precompile` and restart the SISO application in order for the changes to take effect.**

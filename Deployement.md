@@ -13,7 +13,7 @@ The following software is required in order to run SISO successfully on a local 
 - git
 - nodejs
 - sqlite3
-- Ruby >= 2.2.4
+- Ruby >= 2.1.4
 
 The software is publicly available and could probably be installed by using repositories of your specific distro. However, it might be that your distro does not provide the necessary ruby version, it might be interesting to look into [[RVM |https://rvm.io/]]. 
 

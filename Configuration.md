@@ -2,7 +2,7 @@
 
 The SISO application is mainly configured by altering the configuration file or by adding environmental variables.
 
-**Note: options set in the configuration files take precedent then options set as environmental variables.**
+**Note: options set as environmental variables take precedent then options set in the configuration file.**
 
 ## config.yml
 

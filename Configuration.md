@@ -7,8 +7,6 @@ The SISO application is mainly configured by altering the `config/config.yml` fi
 ## Whitelist
 
 The whitelist option specifies the ranges from which it is allowed to create new repositories. By default it is set to the entire IPv4 IP range. The option uses the [[CIDR|https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing]] notation for specifying the network ranges. Multiple ranges can be specified if they are comma separated.
-
-### Example
  
 ```
 IP_WHITE_LIST: 192.168.0.0/24, 144.212.233.45/32, 2001:DB8::0/120
@@ -21,7 +19,6 @@ The SISO application has currently support for the Dutch and English language. T
 - nl
 - en
 
-### Example
 ```
 LOCALE: nl
 LOCALE: en

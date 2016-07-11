@@ -2,7 +2,7 @@
 
 The SISO application focuses around the use of *repositories*. This is a specific area where files can be uploaded and downloaded securely. Each repository contains a random URL which can be easily transmitted by email to any other user. Once access to the URL and password, anyone can access the specific repository and download and upload any file. This makes it great to use a single repository for an extended period of time and use it to safely transfer any sensitive document or file. 
 
-**Note: a demo of the SISO application can be found [[Here|https://siso-demo.herokuapp.com/]].**
+**Note: a demo of the SISO application can be found [[here|https://siso-demo.herokuapp.com/]].**
 
 ## General Usage
 

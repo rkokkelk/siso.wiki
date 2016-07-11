@@ -43,9 +43,15 @@ To prevent a malicious users from 'guessing' the password for a repository by tr
 
 To prevent any sensitive information from being leaked, the SISO application contains use of strong cryptography standards which prevent any unwanted access. Any information stored within the application, either being repository titles and description or file content, is encrypted using the **AES-256-GCM** encryption standard. This standard does not only encrypts the content but also verifies if the encrypted content is not altered. 
 
+To further decrease the chances that the file content are leaked, the SISO application ensures that every encryption step is performed before any data is saved to the harddrive. This assures that no sensitive information is stored anywhere on the system without being encrypted beforehand. This allows for the use of the SISO application on less trusted system such as cloud services. 
+
 The password is not encrypted because this is inherently less secure. The password is therefore stored using the **bcrypt** hashing algorithm. Which is an algorithm which has been specifically designed to be a slow and very resource intensive which makes it a very secure algorithm to store passwords with. 
 
 The encryption uses the password as the _master key_ for all the data related to a certain repository. Because using the password, as is, as a key is very insecure, the SISO application uses a key stretching algorithm named, **PBKDF2**. This algorithms ensures that the entire key-space is used for an encryption key. The current iteration round for the PBKDF2 is set to 20.000 rounds but will be configurable in the future. 
+
+## Audit log
+
+The SISO application contains an audit log of each repository which can be used to verify every action taken in that specific repository. It shows in general when a file was either downloaded, uploaded, deleted or when the repository was created or altered. The audit log itself is stored unencrypted because any administrator should have access to it, but it does not contain any sensitive information. No file contents or names are stored within the audit log, the only variable shown in the logs are the originating IP addresses so that it is clear to the users when someone remotely access the repository. The audit logs will be available for three months after the repository is deleted before it will also be deleted automatically.
 
 ## Automatic removal
 

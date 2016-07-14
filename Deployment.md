@@ -27,7 +27,7 @@ The following steps expect that the required software, mentioned above, is alrea
 1. Copy the source code to the local system. 
   - `git clone https://github.com/rkokkelk/siso`
 2. Run the build script, which will install the necessary software.
- - `bin/build`
+ - `bin/setup`
 3. Configure the SISO application by changing `config/config.yml`, see the [[configuration page|Configuration]] for more information.
 4. Run the run script which starts the SISO application on port 3000.
  - `bin/run` 

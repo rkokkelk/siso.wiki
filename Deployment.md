@@ -30,4 +30,4 @@ The following steps expect that the required software, mentioned above, is alrea
  - `bin/setup`
 3. Configure the SISO application by changing `config/config.yml`, see the [[configuration page|Configuration]] for more information.
 4. Run the run script which starts the SISO application on port 3000.
- - `bin/run` 
+ - `RAILS_ENV=production bin/run` 

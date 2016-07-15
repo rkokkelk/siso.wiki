@@ -5,7 +5,7 @@ There exists a docker build for the SISO application which makes using the appli
 1. Pull the docker build
   - `docker pull rkokkelk/siso`
 2. Run the docker instance
-  - `docker run -e RAILS_ENV=production -p 3000:3000 -it --name siso rkokkelk/siso`
+  - `docker run -p 3000:3000 -it --name siso rkokkelk/siso`
 
 The SISO application is located in the docker instance at:
 `/usr/src/siso`

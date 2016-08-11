@@ -29,3 +29,5 @@ The following steps expect that the required software, mentioned above, is alrea
 3. Configure the SISO application by changing `config/config.yml`, see the [[configuration page|Configuration]] for more information.
 4. Run the run script which starts the SISO application on port 3000.
  - `bin/run` 
+
+To use the SISO application as a systemd service on the system, look at the following [[page|Deployment:systemd]].

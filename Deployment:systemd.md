@@ -1,6 +1,6 @@
 In order to use the SISO application as a system service, use the following steps
 
-1. Copy the systemd service file to `/etc/ystemd/system/siso.service`
+1. Copy the systemd service file to `/etc/systemd/system/siso.service`
 2. Change **User** & **ExecStart** to the appropriate values
 3. Run `systemctl daemon-reload`
 4. Enable siso at boot: `systemctl enable siso`
